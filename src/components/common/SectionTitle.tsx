@@ -1,13 +1,15 @@
-import { Children } from "react";
+import type { ReactNode } from "react";
 
 type SectionTitleProps = {
-    children: ReactNode;
+  children: ReactNode;
+};
+
+function SectionTitle({ children }: SectionTitleProps) {
+  return (
+    <h3 className="text-headline-md font-normal [&_strong]:font-extrabold">
+      {children}
+    </h3>
+  );
 }
 
-function SectionTitle({children}: SectionTitleProps) {
-    return(
-        <h3 className="text-headline-md font-normal [&_strong]: font=extra">{Children}</h3>;
-    );
-}
-
-export default SectionTitle
+export default SectionTitle;
